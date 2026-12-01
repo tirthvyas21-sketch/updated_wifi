@@ -1,0 +1,1 @@
+Put your compatible license-plate detection weights here (for example `license_plate.pt`) and configure `PLATE_MODEL=models/license_plate.pt`. This file is intentionally not included because trained weights have their own licenses and can be large.

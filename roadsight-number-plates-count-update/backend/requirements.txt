@@ -1,0 +1,11 @@
+# Recommended runtime: Windows x64 + Python 3.11
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+python-multipart>=0.0.9
+pillow>=10.0
+opencv-python-headless>=4.9,<5
+ultralytics>=8.3,<9
+numpy>=1.26,<3
+# Versions validated against this project's PaddleOCR 3.x API.
+paddlepaddle==3.2.2
+paddleocr==3.7.0
